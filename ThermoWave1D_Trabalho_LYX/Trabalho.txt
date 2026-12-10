@@ -1,3 +1,1 @@
-Revisão cirúrgica baseada no código final simulador-poroelasticidade-final(1).zip. Foram alterados apenas trechos incompatíveis e diagramas correspondentes. A fundamentação física e os demais conteúdos foram preservados.
-
-A referência original ../../imagens/ProjetoEngenharia-Etapas-Geral-wide.png foi mantida porque essa imagem não foi fornecida.
+Revisão cirúrgica baseada no código final.
